@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Web UI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="assets/Spotify logo.png" alt="Spotify Logo" />
+      </div>
+
+      <nav class="nav-primary">
+        <a href="#" class="nav-item active">
+          <img src="assets/Home.png" alt="Home" />
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-item">
+          <img src="assets/Search.png" alt="Search" />
+          <span>Search</span>
+        </a>
+        <a href="#" class="nav-item">
+          <img src="assets/Your library.png" alt="Your Library" />
+          <span>Your Library</span>
+        </a>
+      </nav>
+
+      <nav class="nav-secondary">
+        <a href="#" class="nav-item">
+          <div class="icon-box create-box">
+            <img src="assets/Create.png" alt="Create Playlist" />
+          </div>
+          <span>Create Playlist</span>
+        </a>
+        <a href="#" class="nav-item">
+          <img src="assets/Liked.png" alt="Liked Songs" class="square-icon" />
+          <span>Liked Songs</span>
+        </a>
+        <a href="#" class="nav-item">
+          <div class="icon-box episodes-box">
+            <img src="assets/your episodes.png" alt="Your Episodes" />
+          </div>
+          <span>Your Episodes</span>
+        </a>
+      </nav>
+
+      <div class="playlist-links">
+        <a href="#">FAV</a>
+        <a href="#">Daily Mix 1</a>
+        <a href="#">Discover Weekly</a>
+        <a href="#">Malayalam</a>
+        <a href="#">Dance / Electronic Mix</a>
+        <a href="#">EDM / Popular</a>
+      </div>
+
+      <a href="#" class="install-app">
+        <img src="assets/grommet-icons_install-option.png" alt="Install App" />
+        <span>Install App</span>
+      </a>
+    </aside>
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="nav-arrows">
+          <img src="assets/top arrow navigation.png" alt="Navigation Arrows" />
+        </div>
+        <div class="user-profile">
+          <img src="assets/User.png" alt="User Avatar" class="avatar" />
+          <span>Angel</span>
+          <img src="assets/fi-ss-caret-down.png" alt="Dropdown" class="caret" />
+        </div>
+      </header>
+      <section class="section">
+        <h1>Good morning</h1>
+        <div class="quick-grid">
+          <div class="quick-card">
+            <img src="assets/Liked.png" alt="Liked Songs" />
+            <span>Liked Songs</span>
+          </div>
+          <div class="quick-card">
+            <img src="assets/image4.png" alt="Neffex Playlist" />
+            <span>Neffex Playlist</span>
+          </div>
+          <div class="quick-card">
+            <img src="assets/image3.png" alt="K/ DA" />
+            <span>K/ DA</span>
+          </div>
+          <div class="quick-card">
+            <img src="assets/image1.png" alt="Liked Songs Mix" />
+            <span>Liked Songs</span>
+          </div>
+          <div class="quick-card">
+            <img src="assets/image2.png" alt="Dance / Electronic Mix" />
+            <span>Dance / Electronic Mix</span>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-header">
+          <h2>Shows you might like</h2>
+          <a href="#" class="see-all">SEE ALL</a>
+        </div>
+        <div class="shows-grid">
+          <div class="show-card">
+            <img src="assets/image9.png" alt="Weekly Motivation" />
+            <h3>Weekly Motivation...</h3>
+            <p>Ben Ina Scott</p>
+          </div>
+          <div class="show-card">
+            <img src="assets/image8.png" alt="Meditation Self" />
+            <h3>MEDITATION SELF</h3>
+            <p>Ibn Hussain Aleen</p>
+          </div>
+          <div class="show-card">
+            <img src="assets/image7.png" alt="Words Beyond Action" />
+            <h3>Words beyond act...</h3>
+            <p>Samuel Scott</p>
+          </div>
+          <div class="show-card">
+            <img src="assets/image6.png" alt="The Alexa Show" />
+            <h3>The Alexa Show</h3>
+            <p>Adriana Tom</p>
+          </div>
+          <div class="show-card">
+            <img src="assets/image5.png" alt="The Stories of Ma..." />
+            <h3>The Stories of Ma...</h3>
+            <p>Lexus</p>
+          </div>
+          <div class="show-card">
+            <img src="assets/image10.png" alt="Motivation Daily" />
+            <h3>Motivation Daily b...</h3>
+            <p>Georgina Martha</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Bottom Music Player -->
+  <footer class="player-bar">
+    <div class="now-playing">
+      <img src="assets/image11.png" alt="Current Track" class="track-art" />
+      <div class="track-info">
+        <span class="track-title">Dreaming On</span>
+        <span class="track-artist">NEFFEX</span>
+      </div>
+      <img src="assets/bx_bxs-heart.png" alt="Like" class="like-icon" />
+    </div>
+
+    <div class="player-controls">
+      <img src="assets/Music Player Options.png" alt="Music Player Controls" />
+    </div>
+
+    <div class="player-right">
+      <img src="assets/Right options.png" alt="Volume and Device Options" />
+    </div>
+  </footer>
+</body>
+</html>

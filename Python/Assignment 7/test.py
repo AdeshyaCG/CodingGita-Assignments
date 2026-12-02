@@ -1,3 +1,4 @@
+import math
 # price = int(input("Enter the price: "))
 # initial = price
 # quantity = int(input("Enter the quantity: "))
@@ -138,12 +139,69 @@
 # else:
 #     print(n, "No")
 
+# n = int(input("Enter a number: "))
+# fact = 1
+# i = 1
+# while i<=n:
+#     fact = fact*i
+#     if fact<=n:
+#         print(i)
+#         break
+#     i +=1
+
+# a = int(input("Enter a number: "))
+# b = int(input("Enter a number: "))
+# if a > b:
+#     hcf = a
+# else:
+#     hcf = b
+# while True:
+#     if a%hcf==0 and b%hcf==0:
+#         break
+#     hcf-=1
+# print(hcf)
+
+# n = int(input("Enter a number: "))
+# sum = 0
+# i =1
+# while i<n:
+#     if n%i==0:
+#         sum = sum+i
+#     i+=1
+# if sum == n:
+#     print("Number is perfect")
+# else:
+#     print("Number is not perfect")
+
+# n = int(input("Enter a number: "))
+# orignal = n
+# digit= 0
+# arm = 0
+# len = int(math.log10(orignal))+1
+# while orignal>0:
+#     digit = orignal%10
+#     arm = arm+digit**len
+#     orignal = orignal//10
+    
+# if (arm==n):
+#     print("Number is Armstrong")
+# else:
+#     print("Number is Not a Armstrong number")
+
+# n = int(input("Enter a number: `"))
+# orignal = n 
+# while orignal >=0:
+#     if (orignal%2==0):
+#         print(0,end="")
+#     else:
+#         print(1,end="")
+    
 n = int(input("Enter a number: "))
-fact = 1
 i = 1
-while i<=n:
-    fact = fact*i
-    if fact<=n:
-        print(i)
-        break
-    i +=1
+sum = 0
+while i<n:
+    if n%i==0:
+        sum = sum+i
+    i+=1
+
+print(sum)
